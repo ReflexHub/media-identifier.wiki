@@ -36,7 +36,7 @@
 ```
 
 ###Example TV Show Response
-```
+```js
 { air_date: '2013-09-25',
   crew: [],
   episode_number: 1,
