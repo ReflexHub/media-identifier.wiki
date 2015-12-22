@@ -16,3 +16,21 @@
   vote_count: 2762,
   media_type: 'movie' }
 ```
+
+###Example TV Show Response
+```js
+[ { backdrop_path: '/g3Cke7hDiIq80HFv6agwxTx8AfT.jpg',
+    first_air_date: '2009-09-23',
+    genre_ids: [ 35, 10751 ],
+    id: 1421,
+    original_language: 'en',
+    original_name: 'Modern Family',
+    overview: 'Modern Family is an American comedy series which debuted on ABC on September 23, 2009. Presented in mockumentary style, the fictional characters frequently talk directly into the camera. The program tells of Jay Pritchett, his second wife, their infant son and his stepson, and his two children and their families. Christopher Lloyd and Steven Levitan conceived the series while sharing stories of their own "modern families".',
+    origin_country: [ 'US' ],
+    poster_path: '/vmokjFmPtDZySnNTQd6uqYcTjNF.jpg',
+    popularity: 7.04406,
+    name: 'Modern Family',
+    vote_average: 7.8,
+    vote_count: 90,
+    media_type: 'tv' }
+```
