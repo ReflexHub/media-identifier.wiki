@@ -3,7 +3,7 @@ In order to increase the chance of success of correctly matching the metadata of
 # Movies
 
 * **omit** the names of actors and directors
-* **include** the movie name and if possible the year of release
+* **include** the movie name and if possible the year of release at the end of the file name
 
 For example **`The Hunger Games`**
 
@@ -18,6 +18,7 @@ Bad:
 ```
 Francis Lawrence The Hunger Games.ext
 The Hunger Games Francis Lawrence.ext
+2014.The.Hunger.Games.ext
 ```
 
 # TV Shows
