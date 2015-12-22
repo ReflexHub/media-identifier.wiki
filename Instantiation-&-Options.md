@@ -14,4 +14,4 @@ When instantiating a **`MediaIdentifier`**, you can pass in some options - all o
 
 **`MediaIdentifier`** already does a pretty good job with removing terms from file names, however you can specify more if you think it is lacking.
 
-You should note that after instantiating a client, you can not later add an API key.
+You should note that after instantiating a client, you can not later add an API key - this must be done when instantiating.
