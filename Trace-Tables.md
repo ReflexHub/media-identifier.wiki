@@ -15,4 +15,4 @@
 | modern.family.2009.101.mp4 | Modern Family - Pilot | ✓ |
 | 2007.the.big.bang.theory.101.mp4 | The Big Bang Theory - Pilot | ✓ |
 | the.middle s01e01.mp4 | The Middle - Pilot | ✓ |
-| the.100.s01e01.mp4 | null | No |
+| the.100.s01e01.mp4 | The 100 - Pilot | ✓ |
