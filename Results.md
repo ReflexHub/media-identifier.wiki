@@ -17,7 +17,7 @@
   media_type: 'movie' }
 ```
 
-###Example TV Show Response
+###Example TV Series Response
 ```js
 [ { backdrop_path: '/g3Cke7hDiIq80HFv6agwxTx8AfT.jpg',
     first_air_date: '2009-09-23',
@@ -33,4 +33,20 @@
     vote_average: 7.8,
     vote_count: 90,
     media_type: 'tv' }
+```
+
+###Example TV Show Response
+```
+{ air_date: '2013-09-25',
+  crew: [],
+  episode_number: 1,
+  guest_stars: [],
+  name: 'Suddenly, Last Summer',
+  overview: 'The family is in the throes of summer activities: Phil and Claire are trying to orchestrate a kid-free week by coordinating Luke\'s camp with Haley\'s beach trip and Alex\'s volunteering excursion; Jay and Gloria are getting Manny ready for his first solo trip back to Colombia; and Mitch and Cam make it a summer to remember.',
+  id: 65050,
+  production_code: null,
+  season_number: 5,
+  still_path: '/hHk1AaDx4zhUduUX29MzsyMxNhV.jpg',
+  vote_average: 9,
+  vote_count: 1 }
 ```
