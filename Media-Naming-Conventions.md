@@ -16,9 +16,9 @@ The.Hunger.Games.2014.ext
 
 Bad:
 ```
-Francis Lawrence The Hunger Games.ext
-The Hunger Games Francis Lawrence.ext
-2014.The.Hunger.Games.ext
+**Francis Lawrence** The Hunger Games.ext
+The Hunger Games **Francis Lawrence**.ext
+**2014**.The.Hunger.Games.ext
 ```
 
 # TV Shows
@@ -37,8 +37,9 @@ Modern.Family.101.ext
 ```
 Bad:
 ```
-Modern Family Steven Levitan s01e01.ext
-Modern Family season 1 episode 1.ext
+Modern Family Steven **Levitan** s01e01.ext
+Modern Family **season** 1 **episode** 1.ext
+Modern Family **s1e1**.ext
 ```
 
 ------
