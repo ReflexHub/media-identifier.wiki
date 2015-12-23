@@ -50,3 +50,39 @@
   vote_average: 9,
   vote_count: 1 }
 ```
+
+###Example Song Response
+```js
+{ wrapperType: 'track',
+  kind: 'song',
+  artistId: 451783136,
+  collectionId: 936832274,
+  trackId: 936832279,
+  artistName: 'WALK THE MOON',
+  collectionName: 'TALKING IS HARD',
+  trackName: 'Shut Up and Dance',
+  collectionCensoredName: 'TALKING IS HARD',
+  trackCensoredName: 'Shut Up and Dance',
+  artistViewUrl: 'https://itunes.apple.com/us/artist/walk-the-moon/id451783136?uo=4',
+  collectionViewUrl: 'https://itunes.apple.com/us/album/shut-up-and-dance/id936832274?i=936832279&uo=4',
+  trackViewUrl: 'https://itunes.apple.com/us/album/shut-up-and-dance/id936832274?i=936832279&uo=4',
+  previewUrl: 'http://a486.phobos.apple.com/us/r1000/022/Music1/v4/a4/32/9f/a4329f69-8a72-1034-499f-262664b37a72/mzaf_289544698424021280.plus.aac.p.m4a',
+  artworkUrl30: 'http://is4.mzstatic.com/image/thumb/Music1/v4/54/1d/0b/541d0b9c-4886-3fe9-ad21-b5522ca3741e/source/30x30bb.jpg',
+  artworkUrl60: 'http://is4.mzstatic.com/image/thumb/Music1/v4/54/1d/0b/541d0b9c-4886-3fe9-ad21-b5522ca3741e/source/60x60bb.jpg',
+  artworkUrl100: 'http://is4.mzstatic.com/image/thumb/Music1/v4/54/1d/0b/541d0b9c-4886-3fe9-ad21-b5522ca3741e/source/100x100bb.jpg',
+  collectionPrice: 9.99,
+  trackPrice: 1.29,
+  releaseDate: '2014-11-28T08:00:00Z',
+  collectionExplicitness: 'notExplicit',
+  trackExplicitness: 'notExplicit',
+  discCount: 1,
+  discNumber: 1,
+  trackCount: 12,
+  trackNumber: 3,
+  trackTimeMillis: 199080,
+  country: 'USA',
+  currency: 'USD',
+  primaryGenreName: 'Alternative',
+  radioStationUrl: 'https://itunes.apple.com/station/idra.936832279',
+  isStreamable: true }
+```
